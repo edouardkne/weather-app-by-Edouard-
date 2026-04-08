@@ -44,8 +44,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [GitHub Repository](https://github.com/FreeDev-Group/weather-app-by-Edouard)  
-- Live Site URL: [Live Demo](https://freedev-group.github.io/weather-app-by-Edouard/)  
+- Solution URL: [GitHub Repository](https://github.com/edouardkne/weather-app-by-Edouard-)  
+- Live Site URL: [Live Demo](https://edouardkne.github.io/weather-app-by-Edouard-/)  
 
 ---
 
